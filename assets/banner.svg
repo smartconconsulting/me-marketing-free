@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="258" viewBox="0 0 1200 258" role="img" aria-labelledby="title">
+<title id="title">ME Marketing · Free edition by Smartcon</title>
+<path fill="#1D2425" d="M0 0h1200v258H0z"/>
+<g transform="translate(50 68) scale(.84)"><path fill="#F7F2E7" d="M0 144V0h24l48 72L120 0h88v20h-68v42h54v20h-54v42h68v20h-90V42L72 110 22 38v106Z"/>
+  <path fill="#F19B70" d="M208 62h20v20h-20z"/></g>
+<path stroke="#8F918A" stroke-width="1.5" d="M293 46v166"/>
+<text x="345" y="145" fill="#F7F2E7" font-family="Georgia, 'Times New Roman', serif" font-size="106" letter-spacing="-5">ME Marketing</text>
+<g font-family="Arial, sans-serif" font-weight="bold" font-size="22" letter-spacing="4">
+<text x="352" y="201" fill="#F19B70">FREE EDITION</text>
+<text x="1146" y="201" text-anchor="end" fill="#F7F2E7">SMARTCON</text>
+</g>
+</svg>

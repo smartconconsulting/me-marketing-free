@@ -1,0 +1,95 @@
+![ME Marketing · Free edition by Smartcon](assets/banner.svg)
+
+# ME Marketing
+
+**Cut the fluff. Make better marketing decisions.**\
+Free edition · 1.0.0-rc.1 · [Türkçe](README.tr.md)
+
+A practical marketing and sales skill for AI agents. For founders, marketers and sales teams who need a clear answer to a customer, a sharper offer or a way to test why enquiries stall.
+
+**Install locally** from this unpacked project in a terminal with Node.js and the Skills CLI available. This installs into the current project.
+
+```sh
+npx skills add . --skill me-marketing-free -a codex
+```
+
+**Try it in a new Codex session**
+
+> $me-marketing-free A customer thinks our £450 workshop is expensive. It includes a live session and a workbook. Draft a two-sentence reply. Keep the price.
+
+[Installation and removal](docs/installation.md) · [Usage](docs/usage.md) · [FAQ](docs/faq.md) · [Changes](CHANGELOG.md)
+
+## A useful reply gives the buyer a choice
+
+All examples are fictional.
+
+**Before**\
+Our competitive price reflects our commitment to excellence.
+
+**After**\
+The £450 covers the live workshop and a workbook your team can use afterwards. Is the main question how the session fits your needs, or how much you have set aside?
+
+The second version explains the fee and invites a specific answer. The seller can decide what to do once the buyer responds.
+
+## What changes on a homepage?
+
+| Before | After |
+| --- | --- |
+| Equipment solutions for every occasion | Rent a portable oven for a busy catering weekend. |
+
+The new line names a product, a buyer and a reason to rent it.
+
+## Six ways to use it
+
+| Decision | Worked example |
+| --- | --- |
+| Positioning and value proposition | [Explain a useful difference on a homepage](examples/positioning.md) |
+| Sales messaging and outreach | [Follow up on a quiet conversation](examples/sales-outreach.md) |
+| Offers and pricing | [Handle a price objection without promising a discount](examples/pricing-objections.md) |
+| B2B and international marketing | [Compare a local distributor with direct sales](examples/international-sales.md) |
+| Customer journey and conversion | [Find a barrier on a booking page](examples/landing-page-review.md) |
+| Marketing measurement | [Choose an experiment from small counts](examples/funnel-analysis.md) |
+
+The [15 marketing principles](skills/me-marketing-free/references/principles.md) cover relevance, evidence, choice, commercial constraints and clear writing. The agent uses five buyer questions internally so a short DM can stay short.
+
+## What happened to 100 leads?
+
+Run the optional calculator from the project root with Python 3. It uses only the standard library.
+
+```sh
+python3 skills/me-marketing-free/scripts/funnel.py leads=100 replies=12 meetings=5 sales=2
+```
+
+| Transition | Advanced | Lost | Step conversion |
+| --- | ---: | ---: | ---: |
+| Leads → replies | 12 | 88 | 12% |
+| Replies → meetings | 5 | 7 | 41.67% |
+| Meetings → sales | 2 | 3 | 40% |
+
+**Overall conversion is 2%.** The JSON includes 95% Wilson intervals. With five meetings, one additional sale would move the closing rate by 20 percentage points. Check the conversations before changing the offer.
+
+## Languages and compatibility
+
+Request British English, natural Turkish or Turkish with English characters. Specify the reader, channel, tone and length. You can ask for a two-line message or a decision memo.
+
+| Environment | Review status |
+| --- | --- |
+| Codex CLI | Local project installation and session checks. Short requests can bypass automatic selection. Use the explicit name for consistent access. |
+| Vercel Skills CLI | Local source workflow. Remote installation pending publication. |
+| Claude Code and Cursor | Setup notes provided. Runtime behaviour untested. |
+| Other Agent Skills hosts | Check support for relative files and optional scripts. Untested. |
+| Python 3 | Calculator runs without an agent, login or third-party package. |
+
+## Privacy and limits
+
+Use anonymised inputs. The skill has no telemetry, network client, background process or account requirement of its own. Your agent and installation tools have separate policies. Read [Security](SECURITY.md) before using business data.
+
+Recommendations depend on the brief. The skill cannot verify market demand, establish causation from a funnel or guarantee sales. Check terms, claims and permissions before sending anything.
+
+## About
+
+Created by **Mert Ergörün, MCIM** · Smartcon. The project draws on an international sales and marketing perspective.
+
+[Feedback and contribution guidelines](CONTRIBUTING.md) · [Behaviour scenarios](tests/scenarios.md)
+
+This is a local review candidate. Publication and licence approval are pending.

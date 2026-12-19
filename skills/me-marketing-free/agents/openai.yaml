@@ -1,0 +1,7 @@
+interface:
+  display_name: "ME Marketing Free"
+  short_description: "Sharpen offers, sales messages and buyer decisions"
+  brand_color: "#99462E"
+  default_prompt: "Use $me-marketing-free to improve my offer and suggest one way to test it."
+policy:
+  allow_implicit_invocation: true
