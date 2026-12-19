@@ -1,19 +1,19 @@
 ![ME Marketing · Free edition by Smartcon](assets/banner.svg)
 
-# ME Marketing
+# ME Marketing Free
 
 **Cut the fluff. Make better marketing decisions.**\
-Free edition · 1.0.0-rc.1 · [Türkçe](README.tr.md)
+v1.0.0 · [MIT licence](LICENSE) · [Türkçe](README.tr.md)
 
-A practical marketing and sales skill for AI agents. For founders, marketers and sales teams who need a clear answer to a customer, a sharper offer or a way to test why enquiries stall.
+A free marketing and sales skill for AI agents. Use **15 practical principles, 6 workflows and 6 worked examples** to sharpen your positioning, write B2B and international sales messages and analyse conversion.
 
-**Install locally** from this unpacked project in a terminal with Node.js and the Skills CLI available. This installs into the current project.
+**Installation** · Run this in your project with Node.js and npm. Choose project scope if prompted.
 
 ```sh
-npx skills add . --skill me-marketing-free -a codex
+npx skills add smartconconsulting/me-marketing-free --skill me-marketing-free -a codex
 ```
 
-**Try it in a new Codex session**
+**Quick start** · Open a new Codex session and call the skill by name.
 
 > $me-marketing-free A customer thinks our £450 workshop is expensive. It includes a live session and a workbook. Draft a two-sentence reply. Keep the price.
 
@@ -54,7 +54,7 @@ The [15 marketing principles](skills/me-marketing-free/references/principles.md)
 
 ## What happened to 100 leads?
 
-Run the optional calculator from the project root with Python 3. It uses only the standard library.
+Run the optional calculator with Python 3 from the repository root. After a CLI installation, replace `skills/` with `.agents/skills/` in the command. It uses only the standard library.
 
 ```sh
 python3 skills/me-marketing-free/scripts/funnel.py leads=100 replies=12 meetings=5 sales=2
@@ -74,8 +74,8 @@ Request British English, natural Turkish or Turkish with English characters. Spe
 
 | Environment | Review status |
 | --- | --- |
-| Codex CLI | Local project installation and session checks. Short requests can bypass automatic selection. Use the explicit name for consistent access. |
-| Vercel Skills CLI | Local source workflow. Remote installation pending publication. |
+| Codex CLI | Local project installation and session checks. In one local Codex CLI 0.179.0 review, automatic selection missed 4 of 10 marketing requests. Use the explicit name for consistent access. |
+| Vercel Skills CLI | Project installation with Skills CLI 1.7.0. See the [installation guide](docs/installation.md). |
 | Claude Code and Cursor | Setup notes provided. Runtime behaviour untested. |
 | Other Agent Skills hosts | Check support for relative files and optional scripts. Untested. |
 | Python 3 | Calculator runs without an agent, login or third-party package. |
@@ -92,4 +92,4 @@ Created by **Mert Ergörün, MCIM** · Smartcon. The project draws on an interna
 
 [Feedback and contribution guidelines](CONTRIBUTING.md) · [Behaviour scenarios](tests/scenarios.md)
 
-This is a local review candidate. Publication and licence approval are pending.
+Released under the [MIT licence](LICENSE). Copyright (c) 2026 Mert Ergörün.

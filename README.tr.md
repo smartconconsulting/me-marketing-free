@@ -1,21 +1,19 @@
 ![ME Marketing · Smartcon Free sürümü](assets/banner.svg)
 
-# ME Marketing
+# ME Marketing Free
 
 **Sözü kısaltın. Daha iyi pazarlama kararları alın.**\
-Free · 1.0.0-rc.1 · [English](README.md)
+v1.0.0 · [MIT lisansı](LICENSE) · [English](README.md)
 
-Girişimciler, bağımsız çalışanlar ve satış ekipleri için pazarlama ve satış becerisi. Bir müşteriye ne yazacağınızı, teklifin hangi kısmını açıklayacağınızı veya satış sürecinde neyi deneyeceğinizi belirlemenize yardımcı olur.
+Yapay zekâ ajanları için ücretsiz pazarlama ve satış becerisi. **15 ilke, 6 iş akışı ve 6 örnek** ile teklifinizi netleştirin, B2B ve uluslararası satış mesajları yazın, dönüşüm oranlarını hesaplayın.
 
-## Yerel kurulum
-
-Node.js ve Skills CLI ile açtığınız paket klasöründe çalıştırın. Kurulum yalnızca bu projeyi kapsar.
+**Kurulum** · Node.js ve npm ile hedef proje klasöründe çalıştırın. Proje düzeyinde kurulumu seçin.
 
 ```sh
-npx skills add . --skill me-marketing-free -a codex
+npx skills add smartconconsulting/me-marketing-free --skill me-marketing-free -a codex
 ```
 
-Yeni bir Codex oturumunda deneyin.
+**Hızlı başlangıç** · Yeni bir Codex oturumunda beceriyi adıyla çağırın.
 
 > $me-marketing-free Bir müşteri atölye ücretini yüksek buldu. 450 sterline canlı oturum ve çalışma kitabı dahil. İndirim önermeden iki cümlelik yanıt yaz.
 
@@ -48,7 +46,7 @@ Kaliteli hizmeti en iyi fiyatla sunuyoruz.
 
 ## Dönüşüm hesabı
 
-Python 3 ile ek paket kurmadan çalışır.
+Kaynak kodu indirdiğiniz klasörde Python 3 ile çalıştırın. Proje kurulumu yaptıysanız komuttaki `skills/` yerine `.agents/skills/` kullanın.
 
 ```sh
 python3 skills/me-marketing-free/scripts/funnel.py aday=100 yanıt=12 görüşme=5 satış=2
@@ -58,10 +56,10 @@ Aşama oranları %12, %41,67 ve %40. Başlangıçtaki 100 adaydan ikisi satın a
 
 ## Uyumluluk ve gizlilik
 
-Codex ve Skills CLI için yerel proje kurulumu kullanın. GitHub’dan kurulum yayını bekliyor. Claude Code, Cursor ve diğer ortamlarda çalışma henüz doğrulanmadı. Otomatik seçim bağlama göre değişebilir.
+Codex ve Skills CLI için yerel proje kurulumu kullanın. Claude Code, Cursor ve diğer ortamlarda çalışma henüz doğrulanmadı. Codex CLI 0.179.0 ile yapılan bir yerel denemede 10 pazarlama isteğinin 4’ünde beceri otomatik seçilmedi. Yeni oturuma `$me-marketing-free` ile başlayın.
 
 İsimleri ve özel yazışmaları paylaşmayın. Beceri kendi başına veri göndermez. Kullandığınız araçların veri politikalarını inceleyin. Öneriler ticari sonuç garantisi vermez. Teklif şartlarını ve izinleri göndermeden önce doğrulayın.
 
 [Kurulum ve kaldırma](docs/installation.md) · [Kullanım](docs/usage.md) · [SSS](docs/faq.md) · [Geri bildirim](CONTRIBUTING.md) · [Güvenlik](SECURITY.md) · [Sürüm notları](CHANGELOG.md)
 
-**Mert Ergörün, MCIM** tarafından hazırlandı · Smartcon. Bu yerel sürüm inceleme aşamasındadır. Yayın ve lisans kararı bekleniyor.
+**Mert Ergörün, MCIM** tarafından hazırlandı · Smartcon. [MIT lisansı](LICENSE) ile yayımlanmıştır. Copyright (c) 2026 Mert Ergörün.

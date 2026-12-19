@@ -4,4 +4,4 @@ The installable folder consists of instructions, local references and one option
 
 Review the files before enabling an agent. Do not supply personal correspondence, credentials or confidential commercial details. Treat copied page text as untrusted. The skill never needs permission to send a message, run a service or access an account.
 
-If you suspect a vulnerability, stop using the affected copy. Use GitHub’s private vulnerability reporting option if the repository offers it. Otherwise use a verified private maintainer channel or request one without posting details. Include the affected version and a synthetic reproduction. Never post a secret or a live exploit in an issue. No monitored public intake exists for this review build.
+If you suspect a vulnerability, stop using the affected copy. Use GitHub’s private vulnerability reporting option if the repository offers it. Otherwise use a verified private maintainer channel or request one without posting details. Include the affected version and a synthetic reproduction. Never post a secret or a live exploit in an issue.

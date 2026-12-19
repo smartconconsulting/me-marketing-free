@@ -17,7 +17,11 @@ Determine channel, relationship, sender role, a relevant observation, permission
 
 ## Fictional example
 
-A fictional translation studio sees a trade show programme in two languages. **Subject — Bilingual speaker notes**\n\nHello, I translate event materials between English and Turkish. Your programme lists sessions in both languages. Would a short sample showing how we handle speaker titles be useful?
+A fictional translation studio sees a trade show programme in two languages.
+
+**Subject — Bilingual speaker notes**
+
+Hello, I translate event materials between English and Turkish. Your programme lists sessions in both languages. Would a short sample showing how we handle speaker titles be useful?
 
 ## Common mistakes
 

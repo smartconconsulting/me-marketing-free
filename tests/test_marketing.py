@@ -197,7 +197,7 @@ class Package(unittest.TestCase):
             self.assertIn("examples/" + f.name, (BASE / "README.md").read_text(encoding="utf-8"))
 
     def test_documents(self):
-        for f in ("README.md", "README.tr.md", "CONTRIBUTING.md", "SECURITY.md",
+        for f in ("LICENSE", "README.md", "README.tr.md", "CONTRIBUTING.md", "SECURITY.md",
                   "CHANGELOG.md", "docs/installation.md", "docs/faq.md", "docs/usage.md",
                   "tests/scenarios.md"):
             self.assertGreater((BASE / f).stat().st_size, 160)
@@ -225,7 +225,7 @@ class Package(unittest.TestCase):
     def test_distribution(self):
         for f in files():
             self.assertFalse(f.is_symlink())
-            self.assertTrue(f.name == ".gitignore" or f.suffix in {".md", ".py", ".svg", ".yaml"}, f)
+            self.assertTrue(f in {BASE / ".gitignore", BASE / "LICENSE"} or f.suffix in {".md", ".py", ".svg", ".yaml"}, f)
             self.assertNotIn(b"\x00", f.read_bytes())
             self.assertLess(f.stat().st_size, 100000)
         self.assertFalse(any(p.is_symlink() for p in SKILL.rglob("*")))

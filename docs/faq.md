@@ -18,7 +18,7 @@ No. It describes a group of observations. Check the time period and definitions,
 
 ## Is the Free edition licensed for redistribution?
 
-The name identifies the edition. Licensing and publication are pending. Wait for approved terms before distributing copies.
+Yes. Keep the copyright and permission notices with copies or substantial portions of the software. See the [MIT licence](../LICENSE).
 
 ## Can I use real customer messages?
 

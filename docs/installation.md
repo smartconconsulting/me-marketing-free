@@ -2,7 +2,19 @@
 
 The skill works from its own directory. Use a folder you control. Inspect existing installations before adding another copy. Do not overwrite a different skill with the same name.
 
-## From this local candidate
+## From GitHub
+
+Run these commands in the target project with Node.js and npm. Choose project scope if prompted.
+
+```sh
+npx skills add smartconconsulting/me-marketing-free --list
+npx skills add smartconconsulting/me-marketing-free --skill me-marketing-free -a codex
+npx skills list -a codex
+```
+
+For a fixed version, download the ZIP and its SHA-256 file from the [v1.0.0 release](https://github.com/smartconconsulting/me-marketing-free/releases/tag/v1.0.0). On macOS, run `shasum -a 256 -c me-marketing-free-v1.0.0.zip.sha256` alongside the ZIP before extracting it.
+
+## From a local copy
 
 With Node.js and npm available, open the unpacked repository in a terminal. Confirm the contents before running any installer. The CLI may ask to download a package or select an installation method. Use project scope.
 
@@ -40,15 +52,7 @@ For a CLI-managed project installation, use the following from the same project.
 npx skills remove me-marketing-free -a codex
 ```
 
-For a manual installation, remove only the directory you added after checking for edits. To reinstall, repeat the local steps and start a new session.
-
-## After publication only
-
-**PENDING PUBLICATION.** This is the proposed GitHub command. It has not been tested against a public repository.
-
-```sh
-npx skills add smartconconsulting/me-marketing-free --skill me-marketing-free -a codex
-```
+For a manual installation, remove only the directory you added after checking for edits. To reinstall, repeat the installation steps and start a new session.
 
 ## Other hosts
 
