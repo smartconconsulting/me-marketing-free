@@ -15,7 +15,7 @@ SKILL = BASE / "skills" / "me-marketing-free"
 ENTRY = SKILL / "SKILL.md"
 SCRIPT = SKILL / "scripts" / "funnel.py"
 GUIDES = {"positioning", "outreach", "offers", "international", "conversion", "measurement"}
-REFERENCES = GUIDES | {"principles", "persuasion"}
+REFERENCES = GUIDES | {"principles", "persuasion", "attention"}
 REFS = SKILL / "references"
 
 
@@ -167,6 +167,27 @@ class Package(unittest.TestCase):
         for name in ("offers", "outreach", "conversion"):
             with self.subTest(guide=name):
                 self.assertIn("](persuasion.md)", (REFS / (name + ".md")).read_text(encoding="utf-8"))
+
+    def test_pre_suasion_is_accessible(self):
+        entry = ENTRY.read_text(encoding="utf-8")
+        self.assertIn("Pre-Suasion", entry.split("---", 2)[1])
+        for name in ("outreach", "positioning", "conversion", "measurement", "persuasion"):
+            with self.subTest(guide=name):
+                self.assertIn("](attention.md)", (REFS / (name + ".md")).read_text(encoding="utf-8"))
+        for name in ("README.md", "README.tr.md"):
+            self.assertIn("](skills/me-marketing-free/references/attention.md)",
+                          (BASE / name).read_text(encoding="utf-8"))
+
+    def test_pre_suasion_scope(self):
+        guide = (REFS / "attention.md").read_text(encoding="utf-8")
+        self.assertIn("978-1-5011-0981-2", guide)
+        self.assertIn("unity as a seventh principle", guide.lower())
+        self.assertIn("](persuasion.md)", guide)
+        self.assertIn("](measurement.md)", guide)
+        rows = [row.split("|")[1].strip() for row in guide.splitlines() if row.startswith("| ")]
+        self.assertIn("Test an unaided first impression", rows)
+        self.assertIn("Demonstrate a feature", rows)
+        self.assertIn("Invite a contribution", rows)
 
     def test_documented_version(self):
         version = re.search(r'^  version: "(.+)"$', ENTRY.read_text(encoding="utf-8"), re.M).group(1)

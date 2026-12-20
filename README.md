@@ -52,6 +52,12 @@ The new line names a product, a buyer and a reason to rent it.
 
 The [15 marketing principles](skills/me-marketing-free/references/principles.md) cover relevance, evidence, choice, commercial constraints and clear writing. The agent uses five buyer questions internally so a short DM can stay short.
 
+## What should the buyer see first?
+
+The [Pre-Suasion guide](skills/me-marketing-free/references/attention.md) helps you choose between showing a feature and learning whether someone can find it. For a tour, show a teacher where the meeting point appears in the timetable. For a first visit, open the home page and ask where the class should meet. Run that test before the tour.
+
+> $me-marketing-free A museum can still change the order of details on its workshop page. Ask a teacher for one suggestion in a short email.
+
 ## When does a deadline matter?
 
 The [six persuasion checks](skills/me-marketing-free/references/persuasion.md) apply Robert Cialdini’s *Influence* to sales conversations. A buyer likes a sample and asks for the price. If only the preview link expires on Friday, the answer can be as simple as “The full set of 80 printed invitations costs £120 including delivery.”

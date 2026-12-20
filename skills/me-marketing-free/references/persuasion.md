@@ -36,4 +36,6 @@ If Thursday only affects access to the preview, answer the price question with t
 
 ## Source and scope
 
+For shared identity, joint work or what to show before an offer, use the [Pre-Suasion guide](attention.md). It covers unity separately from the six checks above.
+
 Robert B. Cialdini, *Influence: The Psychology of Persuasion*, March 2009 electronic edition, ISBN 978-0-06-189990-4, chapters 2–7. Chapter 1 and the epilogue explain why people rely on cues. Check that each cue still points to a real benefit. These sales applications and fictional examples are original to ME Marketing Free. Treat their effect on sales as a hypothesis.

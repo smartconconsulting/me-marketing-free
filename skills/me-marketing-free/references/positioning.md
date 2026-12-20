@@ -14,6 +14,7 @@ Identify a buying trigger, a particular user, the current workaround, one defens
 2. Describe the cost or inconvenience of that approach in the buyer’s own vocabulary. Do not put reconstructed language in quotation marks.
 3. Trace one capability to a visible change in a task. Check whether a close alternative can credibly claim the same thing. If so, get more specific about fit.
 4. Give the headline one job. Let the second line explain how the change happens. Offer a demonstration or other inspectable next step.
+5. Compare the [first impression](attention.md) with the next screen. Use the buyer’s words for the task. Drop a visual cue that draws attention away from the feature the buyer needs.
 
 ## Fictional example
 

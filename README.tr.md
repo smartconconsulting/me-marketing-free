@@ -44,6 +44,12 @@ Kaliteli hizmeti en iyi fiyatla sunuyoruz.
 
 [15 temel ilke](skills/me-marketing-free/references/principles.md), alıcının neye karar vereceğine ve hangi bilginin eksik olduğuna odaklanır. Bağlantılı rehberler İngilizcedir.
 
+## Alıcı ilk neyi görmeli?
+
+[Pre-Suasion rehberi](skills/me-marketing-free/references/attention.md), bir özelliği nasıl sunacağınızı ve ziyaretçinin onu kendi başına bulup bulamadığını nasıl sınayacağınızı anlatır. Bir öğretmene tanıtım yaparken buluşma yerini programda gösterebilirsiniz. Bulunabilirliği sınarken önce ana sayfayı açın ve sınıfın nerede buluşacağını sorun. Tanıtımı testten sonra yapın.
+
+> $me-marketing-free Müzenin atölye sayfasında bilgilerin sırasını hâlâ değiştirebiliyoruz. Bir öğretmenden bu konuda tek bir öneri isteyen kısa bir e-posta yaz.
+
 ## Son tarihi ne zaman söylemeli?
 
 Robert Cialdini’nin *Influence* kitabından uyarlanan [altı ikna ilkesi](skills/me-marketing-free/references/persuasion.md), satış görüşmesinde hangi bilgiyi paylaşacağınıza karar vermenize yardımcı olur. Alıcı örneği beğenip fiyat sorduysa ve cuma günü yalnızca önizleme bağlantısı kapanıyorsa şu yanıt yeterli olabilir.

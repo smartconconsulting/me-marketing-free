@@ -18,6 +18,8 @@ Ask for a time window, the unit counted, the same starting group, a clear succes
 
 ## Fictional example
 
+To test a [request for advice](attention.md), randomly assign eligible recipients to two groups if practical. Keep the preview, timing and topic fixed. Change only the question. Compare “What do you think of the current order?” with “What order would you suggest?” while the order is still open. Over a fixed period, count distinct buyers attending a review per buyer assigned to each group. Track revision time and paid orders separately. A reply alone cannot establish sales impact.
+
 For a fictional group of 100 leads, 12 replied, five met and two bought. Step rates are 12%, 41.67% and 40%. Overall conversion is 2%. With only five meetings, a single additional sale would shift the last rate by 20 percentage points. Review the relevance of the first message before drawing conclusions about closing skill.
 
 ## Common mistakes

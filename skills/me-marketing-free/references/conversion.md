@@ -15,6 +15,7 @@ Identify the arrival source, likely intent, page content, promised action, devic
 3. Separate a visible barrier from a possible explanation. Extra fields may deter buyers, but a low completion rate alone cannot identify the reason.
 4. Prioritise a reversible change. Keep necessary consent, accessibility and cancellation options visible. Check the hand-off after the click.
 5. [Check each trust claim](persuasion.md) beside the action. A customer story can illustrate fit. A qualified reviewer can verify a specific feature. Replace unsupported endorsements with a labelled demonstration.
+6. Test the [unaided first impression](attention.md) before explaining the interface. Start on the normal entry page, then give a goal without naming the control. Record any assistance.
 
 ## Fictional example
 

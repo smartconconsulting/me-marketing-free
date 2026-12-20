@@ -15,6 +15,7 @@ Determine channel, relationship, sender role, a relevant observation, permission
 3. For an objection, respond to the concern stated. For a simple acknowledgement, invite feedback on one choice. Silence is ambiguous.
 4. Match the relationship. For a first formal contact use a courteous greeting. If a follow-up adds no useful information, leave the conversation alone. Respect opt-outs.
 5. After a sample, use the [persuasion checks](persuasion.md) to identify what the buyer actually agreed to. Answer their stated concern. “Send me the sample” gives permission to send that sample only.
+6. When introducing a [guided preview](attention.md), put one specific benefit beside the link. Ask for advice only if the recipient can influence a real decision. Honour requests for the link alone.
 
 ## Fictional example
 
