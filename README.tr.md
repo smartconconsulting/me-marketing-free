@@ -3,7 +3,7 @@
 # ME Marketing Free
 
 **Sözü kısaltın. Daha iyi pazarlama kararları alın.**\
-v1.0.0 · [MIT lisansı](LICENSE) · [English](README.md)
+v1.1.0-dev · [MIT lisansı](LICENSE) · [English](README.md)
 
 Yapay zekâ ajanları için ücretsiz pazarlama ve satış becerisi. **15 ilke, 6 iş akışı ve 6 örnek** ile teklifinizi netleştirin, B2B ve uluslararası satış mesajları yazın, dönüşüm oranlarını hesaplayın.
 
@@ -43,6 +43,16 @@ Kaliteli hizmeti en iyi fiyatla sunuyoruz.
 | Ölçüm | [Satış hunisi](examples/funnel-analysis.md) |
 
 [15 temel ilke](skills/me-marketing-free/references/principles.md), alıcının neye karar vereceğine ve hangi bilginin eksik olduğuna odaklanır. Bağlantılı rehberler İngilizcedir.
+
+## Son tarihi ne zaman söylemeli?
+
+Robert Cialdini’nin *Influence* kitabından uyarlanan [altı ikna ilkesi](skills/me-marketing-free/references/persuasion.md), satış görüşmesinde hangi bilgiyi paylaşacağınıza karar vermenize yardımcı olur. Alıcı örneği beğenip fiyat sorduysa ve cuma günü yalnızca önizleme bağlantısı kapanıyorsa şu yanıt yeterli olabilir.
+
+> 80 adet basılı davetiyenin kargo dahil toplam fiyatı 120 sterlin.
+
+Şimdi üretim takviminin teslimatı etkilediği bir örnek deneyin.
+
+> $me-marketing-free Müşteri 80 davetiye için fiyat soruyor. Kargo dahil toplam 120 sterlin. Cuma gününe kadar onaylarsa pazartesi kargoya verebiliyoruz. İki cümlelik yanıt yaz.
 
 ## Dönüşüm hesabı
 

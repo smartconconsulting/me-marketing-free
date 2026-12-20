@@ -14,6 +14,7 @@ Determine channel, relationship, sender role, a relevant observation, permission
 2. Put one concrete use of the offer in the opening. Cold email can carry a precise subject. Keep an Instagram DM short enough to read at a glance. A LinkedIn connection note should explain the professional link without demanding a meeting.
 3. For an objection, respond to the concern stated. For a simple acknowledgement, invite feedback on one choice. Silence is ambiguous.
 4. Match the relationship. For a first formal contact use a courteous greeting. If a follow-up adds no useful information, leave the conversation alone. Respect opt-outs.
+5. After a sample, use the [persuasion checks](persuasion.md) to identify what the buyer actually agreed to. Answer their stated concern. “Send me the sample” gives permission to send that sample only.
 
 ## Fictional example
 

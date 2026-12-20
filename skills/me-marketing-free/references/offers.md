@@ -13,7 +13,8 @@ Collect confirmed amount, currency, inclusions, exclusions, payment basis, deliv
 1. State what the customer receives and what they will be able to do. Separate the purchased deliverable from hoped-for business results.
 2. Distinguish a budget ceiling from an unclear scope or a competing quotation. If unknown, ask a neutral question about what they are weighing up.
 3. Compare equivalent quantities, support and terms. If authorised, offer a smaller scope and make the consequence explicit. Do not invent a concession.
-4. Mention a cut-off only when it exists and explain what expires. If terms are uncertain, identify what needs confirmation.
+4. Apply the [scarcity check](persuasion.md) to each cut-off. If a booking window closes, say which delivery date it affects. Keep price validity separate.
+5. When a mandatory cost appears after approval, give the old total, the new total and the reason for the change. Wait for a new decision before proceeding.
 
 ## Fictional example
 

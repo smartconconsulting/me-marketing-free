@@ -15,6 +15,7 @@ SKILL = BASE / "skills" / "me-marketing-free"
 ENTRY = SKILL / "SKILL.md"
 SCRIPT = SKILL / "scripts" / "funnel.py"
 GUIDES = {"positioning", "outreach", "offers", "international", "conversion", "measurement"}
+REFERENCES = GUIDES | {"principles", "persuasion"}
 REFS = SKILL / "references"
 
 
@@ -135,7 +136,7 @@ class Package(unittest.TestCase):
         self.assertIn("name: " + SKILL.name + "\n", meta)
         self.assertRegex(SKILL.name, r"^[a-z0-9]+(-[a-z0-9]+)*$")
         self.assertLessEqual(len(SKILL.name), 64)
-        self.assertIn('version: "1.0.0"', meta)
+        self.assertIn('version: "1.1.0-dev"', meta)
         desc = re.search(r'^description: "(.+)"$', meta, re.M).group(1)
         self.assertTrue(1 <= len(desc) <= 1024)
         self.assertLess(len(body.splitlines()), 100)
@@ -148,12 +149,32 @@ class Package(unittest.TestCase):
 
     def test_self_contained(self):
         expected = {"SKILL.md", "agents/openai.yaml", "scripts/funnel.py"}
-        expected |= {"references/" + n + ".md" for n in GUIDES | {"principles"}}
+        expected |= {"references/" + n + ".md" for n in REFERENCES}
         self.assertEqual({p.relative_to(SKILL).as_posix() for p in files() if SKILL in p.parents}, expected)
 
     def test_routing(self):
         refs = re.findall(r"\]\(references/([a-z]+)\.md\)", ENTRY.read_text(encoding="utf-8"))
-        self.assertCountEqual(refs, GUIDES | {"principles"})
+        self.assertCountEqual(refs, REFERENCES)
+
+    def test_persuasion_checks(self):
+        t = (REFS / "persuasion.md").read_text(encoding="utf-8")
+        checks = ["Reciprocity", "Commitment and consistency", "Social proof",
+                  "Liking", "Authority", "Scarcity"]
+        headings = re.findall(r"^## (.+)$", t, re.M)
+        self.assertEqual(headings[:6], checks)
+        self.assertIn("Robert B. Cialdini", t)
+        self.assertIn("978-0-06-189990-4", t)
+        for name in ("offers", "outreach", "conversion"):
+            with self.subTest(guide=name):
+                self.assertIn("](persuasion.md)", (REFS / (name + ".md")).read_text(encoding="utf-8"))
+
+    def test_documented_version(self):
+        version = re.search(r'^  version: "(.+)"$', ENTRY.read_text(encoding="utf-8"), re.M).group(1)
+        for name in ("README.md", "README.tr.md"):
+            t = (BASE / name).read_text(encoding="utf-8")
+            self.assertIn("v" + version + " ·", t)
+            self.assertIn("](skills/me-marketing-free/references/persuasion.md)", t)
+        self.assertIn("## " + version + " ·", (BASE / "CHANGELOG.md").read_text(encoding="utf-8"))
 
     def test_guides(self):
         for name in GUIDES:

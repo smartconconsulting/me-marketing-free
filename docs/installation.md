@@ -12,7 +12,7 @@ npx skills add smartconconsulting/me-marketing-free --skill me-marketing-free -a
 npx skills list -a codex
 ```
 
-For a fixed version, download the ZIP and its SHA-256 file from the [v1.0.0 release](https://github.com/smartconconsulting/me-marketing-free/releases/tag/v1.0.0). On macOS, run `shasum -a 256 -c me-marketing-free-v1.0.0.zip.sha256` alongside the ZIP before extracting it.
+Use the main branch for the six persuasion checks. The [v1.0.0 release](https://github.com/smartconconsulting/me-marketing-free/releases/tag/v1.0.0) predates them. For that fixed version, download its ZIP and SHA-256 file. On macOS, run `shasum -a 256 -c me-marketing-free-v1.0.0.zip.sha256` alongside the ZIP before extracting it.
 
 ## From a local copy
 

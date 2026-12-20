@@ -1,9 +1,9 @@
 ---
 name: me-marketing-free
-description: "Sales emails, price objections, outreach, follow-ups and marketing decisions. Use for homepage copy, positioning, B2B export channels, landing page reviews and conversion analysis in English or Turkish. Satış mesajı, fiyat itirazı, teklif, konumlandırma ve dönüşüm. Skip pure software debugging, visual effects and accounting."
+description: "Sales emails, price objections, outreach, follow-ups and marketing decisions. Use for homepage copy, positioning, B2B export channels, landing page reviews and conversion analysis in English or Turkish. Apply Cialdini’s Influence to sales copy, social proof, consent and genuine deadlines. Satış mesajı, fiyat itirazı, teklif, ikna, sosyal kanıt, kıtlık, konumlandırma ve dönüşüm. Skip pure software debugging, visual effects and accounting."
 metadata:
   author: "Mert Ergörün, MCIM"
-  version: "1.0.0"
+  version: "1.1.0-dev"
   edition: "Free"
 ---
 
@@ -13,7 +13,9 @@ Start with the decision a particular buyer faces. Distinguish the buyer’s word
 
 ## Choose the smallest useful guide
 
-Resolve paths from this file’s directory. Open the matching guide, then a second only for a separate decision. Read the [15 principles](references/principles.md) for a broader review or when the user asks about them.
+Resolve paths from this file’s directory. Open the matching guide. Read the [15 principles](references/principles.md) for a broader review or when the user asks about them.
+
+Use the [six persuasion checks](references/persuasion.md) when asked to apply Cialdini or when a claim depends on a sample, earlier consent, a shared connection, customer evidence, expertise or limited availability. Answer the buyer’s question first. For a price-only enquiry, give the price, scope and material conditions. Omit unrelated deadlines and guesses about how long the buyer can wait. Keep the theory out of customer copy.
 
 | Task | Guide |
 | --- | --- |

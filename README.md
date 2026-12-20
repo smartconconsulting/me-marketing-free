@@ -3,7 +3,7 @@
 # ME Marketing Free
 
 **Cut the fluff. Make better marketing decisions.**\
-v1.0.0 · [MIT licence](LICENSE) · [Türkçe](README.tr.md)
+v1.1.0-dev · [MIT licence](LICENSE) · [Türkçe](README.tr.md)
 
 A free marketing and sales skill for AI agents. Use **15 practical principles, 6 workflows and 6 worked examples** to sharpen your positioning, write B2B and international sales messages and analyse conversion.
 
@@ -51,6 +51,14 @@ The new line names a product, a buyer and a reason to rent it.
 | Marketing measurement | [Choose an experiment from small counts](examples/funnel-analysis.md) |
 
 The [15 marketing principles](skills/me-marketing-free/references/principles.md) cover relevance, evidence, choice, commercial constraints and clear writing. The agent uses five buyer questions internally so a short DM can stay short.
+
+## When does a deadline matter?
+
+The [six persuasion checks](skills/me-marketing-free/references/persuasion.md) apply Robert Cialdini’s *Influence* to sales conversations. A buyer likes a sample and asks for the price. If only the preview link expires on Friday, the answer can be as simple as “The full set of 80 printed invitations costs £120 including delivery.”
+
+Try it with a real production constraint.
+
+> $me-marketing-free A buyer asks about 80 invitations. The total is £120 including delivery. Approval by Friday secures Monday dispatch. Write a two-sentence reply.
 
 ## What happened to 100 leads?
 
